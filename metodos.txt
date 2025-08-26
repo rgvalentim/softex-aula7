@@ -1,0 +1,5 @@
+.push() - adiciona um elemento no final
+.pop() - Remove o último elemento
+.length - Retorna o número de elementos no array
+ for (let i = 0 ; i <= 10 ; i++)
+ let nomes[ivo, robson, suzane, carla]
